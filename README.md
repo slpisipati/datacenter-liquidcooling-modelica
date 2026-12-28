@@ -4,7 +4,6 @@ A transient Modelica model of a 120 kW direct-to-chip liquid-cooled GPU rack wit
 
 **Tools:** Modelica (OpenModelica / Dymola), LBNL Modelica Buildings Library, Modelica Standard Library 4.x
 
-![Temperatures](plots/temperatures.png)
 
 ---
 
@@ -35,7 +34,6 @@ Every result was checked against a first-principles hand calculation.
 | 2-min loss of facility water | Coolant supply +12.5 K (30 → 42.5 °C), GPU peak ~78.5 °C (+10 K), 15–20 s after cooling returns | 102 kW ÷ ~1 MJ/K ≈ 0.1 K/s → ~12 K in 120 s |
 | Recovery | CDU rejects ~253 kW (~2.5× normal); facility valve fully open for ~2 min | Heat stored ≈ 102 kW × 120 s ≈ 12 MJ ≈ extra heat removed afterwards |
 
-![CDU heat and facility flow](plots/cdu_heat_flow.png)
 
 ### What I learned
 
